@@ -42,3 +42,8 @@ tmp/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# The user-level gitignore ignores every directory named "app".
+# Keep this project's application package tracked.
+!/app/
+!/app/**
