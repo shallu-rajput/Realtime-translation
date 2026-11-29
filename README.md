@@ -6,9 +6,9 @@ Real Time Voice Translation From English to Hindi, Punjabi etc.
 ## Clone repo ##
 Open Terminal in directory where you want to setup this project
 
-**git clone https://github.com/mohitnauty/TalkSync.git**
+**git clone https://github.com/shallu-rajput/Realtime-translation**
 
-**cd TalkSync**
+**cd Realtime-translation**
 
 **Open Project in VS Code or in Any Editor, Open Editor Terminal**
 
