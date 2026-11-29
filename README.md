@@ -22,5 +22,5 @@ Open Terminal in directory where you want to setup this project
 5. Open Chrome Browser and open URL **chrome://extensions**
 6. Click on **LOAD UNPACKED**
 7. Select extension folder from the project
-8. Then Start Google Meet and after starting meeting you will see a popup window for translation of **TalkSync**.
+8. Then Start Google Meet and after starting meeting you will see a popup window for translation of **Realtime-translation**.
 9. Connect, Join and Click on Captur Google Audio (Always Toggle ON use tab audio with screen share)
